@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* == NAVBAR == */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #1f2a35;
+}
+
+nav .logo {
+    color: #fff;
+}
+
+nav .logo span {
+    color: #00c6ff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #00c6ff;
+}
+
+/* ================= HERO ================= */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #1f2a35, #2c5364);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    margin-top: 10px;
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 22px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #00c6ff;
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 60px 10%;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #1f2a35;
+}
+
+.dark {
+    background: #1f2a35;
+    color: white;
+}
+
+.dark h2 {
+    color: #00c6ff;
+}
+
+/* ================= EDUCATION CARDS ================= */
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #00c6ff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card span {
+    color: gray;
+}
+
+/* ================= CONTACT ================= */
+.contact-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding-left: 10px;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+/* ================= SKILLS ================= */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.skill-card {
+    background: #ffffff;
+    color: #333;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #00c6ff;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+}
+
+/*  FIX: Skill Heading (h3) */
+.skill-card h3 {
+    font-size: 21px;          /* Heading bigger */
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #2880ece4;           /*  Attractive professional blue */
+}
+
+/* Skill description text */
+.skill-card p {
+    font-size: 14px;          /* Normal text */
+    line-height: 1.6;
+    color: #444;
+}
+
+/* 🔑 FIX: Bold keywords (NOT bigger) */
+.skill-card p strong {
+    font-size: 14px;          /* SAME as paragraph */
+    font-weight: 600;         /* Bold only */
+    color: #000;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #111;
+    color: #ccc;
+}
